@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 660" role="img" aria-label="りんごフィット トレーニングビジュアル">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0ff8a"/>
+      <stop offset="0.55" stop-color="#c8ff3d"/>
+      <stop offset="1" stop-color="#63d6a8"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252a31"/>
+      <stop offset="1" stop-color="#0e1013"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c8ff3d" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <circle cx="310" cy="330" r="290" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#c8ff3d">
+    <circle cx="310" cy="330" r="150" opacity=".32" stroke-width="1"/>
+    <circle cx="310" cy="330" r="225" opacity=".22" stroke-width="1" stroke-dasharray="3 10"/>
+    <circle cx="310" cy="330" r="300" opacity=".14" stroke-width="1" stroke-dasharray="1 14"/>
+    <path d="M40 330h540M310 30v600" opacity=".08"/>
+    <path d="M110 130l400 400M510 130L110 530" opacity=".08"/>
+  </g>
+
+  <!-- 浮游粒子 -->
+  <g fill="#c8ff3d">
+    <circle cx="96" cy="120" r="3" opacity=".8"/>
+    <circle cx="520" cy="96" r="2" opacity=".6"/>
+    <circle cx="560" cy="470" r="3.5" opacity=".7"/>
+    <circle cx="70" cy="470" r="2" opacity=".5"/>
+    <circle cx="180" cy="70" r="1.6" opacity=".6"/>
+    <circle cx="470" cy="590" r="2.4" opacity=".5"/>
+  </g>
+
+  <!-- 哑铃 -->
+  <g transform="rotate(-27 310 330)">
+    <ellipse cx="310" cy="345" rx="210" ry="18" fill="#000" opacity=".55" filter="url(#blur)"/>
+    <!-- bar -->
+    <rect x="150" y="317" width="320" height="26" rx="13" fill="url(#metal)"/>
+    <rect x="150" y="321" width="320" height="6" rx="3" fill="#fff" opacity=".28"/>
+    <!-- left plates -->
+    <rect x="112" y="250" width="48" height="160" rx="16" fill="url(#plate)" stroke="#c8ff3d" stroke-width="2"/>
+    <rect x="124" y="274" width="24" height="112" rx="10" fill="#1a1e24"/>
+    <rect x="166" y="270" width="34" height="120" rx="12" fill="url(#plate)" stroke="#c8ff3d" stroke-width="1.6"/>
+    <!-- right plates -->
+    <rect x="460" y="250" width="48" height="160" rx="16" fill="url(#plate)" stroke="#c8ff3d" stroke-width="2"/>
+    <rect x="472" y="274" width="24" height="112" rx="10" fill="#1a1e24"/>
+    <rect x="420" y="270" width="34" height="120" rx="12" fill="url(#plate)" stroke="#c8ff3d" stroke-width="1.6"/>
+    <!-- highlights -->
+    <rect x="116" y="256" width="40" height="6" rx="3" fill="#fff" opacity=".10"/>
+    <rect x="464" y="256" width="40" height="6" rx="3" fill="#fff" opacity=".10"/>
+  </g>
+
+  <g fill="#f5f7f2" opacity=".8" font-family="Arial, sans-serif" font-weight="700">
+    <text x="48" y="620" font-size="13" letter-spacing="10">TRAIN YOUR BODY</text>
+  </g>
+  <text x="48" y="70" fill="#c8ff3d" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="8">APPLE FIT</text>
+</svg>

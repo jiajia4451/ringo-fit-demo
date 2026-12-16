@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-label="代表トレーナー">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1e24"/>
+      <stop offset="1" stop-color="#0c0e11"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8ff3d"/>
+      <stop offset="1" stop-color="#63d6a8"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#c8ff3d" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="520" height="560" rx="28" fill="url(#bg)"/>
+  <rect x="16" y="16" width="488" height="528" rx="22" fill="none" stroke="#262b32"/>
+  <circle cx="260" cy="200" r="200" fill="url(#halo)"/>
+
+  <!-- 人物剪影 -->
+  <g>
+    <!-- torso / shoulders -->
+    <path d="M260 286c-66 0-118 34-146 92-12 24-18 52-20 86h332c-2-34-8-62-20-86-28-58-80-92-146-92z" fill="#14171c"/>
+    <path d="M260 286c-66 0-118 34-146 92-12 24-18 52-20 86h72c8-34 24-64 52-86 16-13 28-46 42-92z" fill="url(#rim)" opacity=".25"/>
+    <!-- neck -->
+    <rect x="236" y="238" width="48" height="62" rx="20" fill="#0e1014"/>
+    <!-- head -->
+    <ellipse cx="260" cy="186" rx="62" ry="74" fill="#111318"/>
+    <!-- hair/hat -->
+    <path d="M198 172c6-44 42-64 62-64s56 20 62 64c-14-18-36-28-62-28s-48 10-62 28z" fill="#0b0d10"/>
+    <!-- rim light -->
+    <path d="M322 176c0 44-28 76-62 84 22-2 44-22 54-48 6-14 8-26 8-36z" fill="url(#rim)" opacity=".55"/>
+    <!-- shoulders line -->
+    <path d="M180 300c24-12 52-16 80-16s56 4 80 16" stroke="#c8ff3d" stroke-width="2" fill="none" opacity=".35"/>
+    <!-- neck/chest -->
+    <path d="M230 330l30 30 30-30" stroke="#262b32" stroke-width="3" fill="none"/>
+  </g>
+
+  <text x="46" y="512" fill="#c8ff3d" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="8">APPLE FIT TRAINER</text>
+</svg>
